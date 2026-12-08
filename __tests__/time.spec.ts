@@ -3,7 +3,6 @@ import { time } from '@src/time.js'
 import { delay } from 'extra-promise'
 import { pass } from '@blackglory/pass'
 
-const TIME_ERROR = 1
 const logSpy = vi.spyOn(console, 'log').mockImplementation(pass)
 
 afterEach(() => logSpy.mockClear())
@@ -26,6 +25,6 @@ describe('time', () => {
 
     expect(logSpy).toBeCalledWith('foo', expect.stringMatching(/^\d+(?:\.\d+)?ms$/))
     expect(result).toBe('bar')
-    expect(endTime - startTime).toBeGreaterThanOrEqual(1000 - TIME_ERROR)
+    expect(endTime - startTime).toBeGreaterThanOrEqual(1000)
   })
 })
