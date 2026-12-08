@@ -1,9 +1,9 @@
+import { describe, test, expect, vi, afterEach } from 'vitest'
 import { group } from '@src/group.js'
-import { jest } from '@jest/globals'
 import { pass } from '@blackglory/pass'
 
-const groupSpy = jest.spyOn(console, 'group').mockImplementation(pass)
-const groupEndSpy = jest.spyOn(console, 'groupEnd').mockImplementation(pass)
+const groupSpy = vi.spyOn(console, 'group').mockImplementation(pass)
+const groupEndSpy = vi.spyOn(console, 'groupEnd').mockImplementation(pass)
 
 afterEach(() => {
   groupSpy.mockClear()
@@ -13,7 +13,7 @@ afterEach(() => {
 describe('group', () => {
   describe('fn', () => {
     test('sync', () => {
-      const fn = jest.fn(() => 'foo')
+      const fn = vi.fn(() => 'foo')
 
       const result = group(fn)
 
@@ -24,7 +24,7 @@ describe('group', () => {
     })
 
     test('async', async () => {
-      const fn = jest.fn(async () => 'foo')
+      const fn = vi.fn(async () => 'foo')
 
       const promise = group(fn)
       const groupEndSpyCalls1 = groupEndSpy.mock.calls.length
@@ -41,7 +41,7 @@ describe('group', () => {
 
   describe('label', () => {
     test('without label', () => {
-      const fn = jest.fn(() => 'foo')
+      const fn = vi.fn(() => 'foo')
 
       const result = group(fn)
 
@@ -50,7 +50,7 @@ describe('group', () => {
     })
 
     test('with label', () => {
-      const fn = jest.fn(() => 'foo')
+      const fn = vi.fn(() => 'foo')
 
       const result = group('label', fn)
 

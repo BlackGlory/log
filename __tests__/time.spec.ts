@@ -1,10 +1,10 @@
+import { describe, test, expect, vi, afterEach } from 'vitest'
 import { time } from '@src/time.js'
 import { delay } from 'extra-promise'
-import { jest } from '@jest/globals'
 import { pass } from '@blackglory/pass'
 
 const TIME_ERROR = 1
-const logSpy = jest.spyOn(console, 'log').mockImplementation(pass)
+const logSpy = vi.spyOn(console, 'log').mockImplementation(pass)
 
 afterEach(() => logSpy.mockClear())
 
