@@ -61,5 +61,8 @@
     "extra-promise": "^6.0.4",
     "extra-utils": "^5.20.0",
     "justypes": "^4.4.1"
+  },
+  "allowScripts": {
+    "husky@4.3.8": true
   }
 }
