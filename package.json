@@ -12,7 +12,7 @@
   "types": "lib/index.d.ts",
   "sideEffects": false,
   "engines": {
-    "node": ">=16"
+    "node": ">=22"
   },
   "repository": "git@github.com:BlackGlory/log.git",
   "author": "BlackGlory <woshenmedoubuzhidao@blackglory.me>",
