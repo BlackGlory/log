@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [3.0.0](https://github.com/BlackGlory/log/compare/v2.1.0...v3.0.0) (2026-12-08)
+
+
+### ⚠ BREAKING CHANGES
+
+* Node.js v16 => Node.js v22
+
+* upgrade dependencies ([ebd6ad5](https://github.com/BlackGlory/log/commit/ebd6ad57d808951be16916b25ad83d8d83ad0b65))
+
 ## [2.1.0](https://github.com/BlackGlory/log/compare/v2.0.2...v2.1.0) (2026-02-12)
 
 
